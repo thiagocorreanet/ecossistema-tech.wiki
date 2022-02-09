@@ -9,3 +9,4 @@ Esse wiki tem como objetivo de compartilhar links de blogs sobre tecnologias Mic
 | Dirceu Resende | https://www.dirceuresende.com/
 | Comunidade de dados | https://luizlima.net/links-comunidade/
 | André Secco | https://andresecco.com.br/posts/
+| Fabiano Amorim | https://blogfabiano.com/
