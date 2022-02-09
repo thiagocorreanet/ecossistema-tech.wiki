@@ -4,4 +4,4 @@ Esse documento tem como objetivo de compartilhar links uteis sobre eventos:
 
 |  Site|   Links
 | ------------ | ------------ |
-| Meetup  |  https://renatogroffe.medium.com/
+| Meetup  |  https://www.meetup.com/dotnet-Sao-Paulo/
